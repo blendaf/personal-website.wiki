@@ -1,4 +1,4 @@
-# Welcome to the geografitorget.se wiki!
+Welcome to the geografitorget.se wiki!
 
 ***
 
